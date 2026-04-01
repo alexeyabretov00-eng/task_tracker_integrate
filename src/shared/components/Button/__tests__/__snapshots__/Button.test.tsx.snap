@@ -1,0 +1,15 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Button test should render 1`] = `
+.c0 {
+  color: #007bff;
+}
+
+<div>
+  <button
+    class="c0"
+  >
+    Button
+  </button>
+</div>
+`;

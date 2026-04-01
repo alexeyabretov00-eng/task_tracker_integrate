@@ -1,0 +1,14 @@
+node_modules
+.idea
+
+*storybook.log
+storybook-static
+dist
+build
+build-dev
+coverage
+
+.vscode
+.npmrc
+.codeass
+.codeassistant
